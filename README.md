@@ -1,2 +1,2 @@
-# params-searchparams-practice-app-2
+# params-searchParams-practice-app-2
 Nextjs-Project-app-2
